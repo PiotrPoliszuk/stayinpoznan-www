@@ -3,16 +3,16 @@
   "ratings": [
     {
       "method": "public-page-observation",
-      "observed_at": "2026-12-08T07:08:07Z",
+      "observed_at": "2026-12-10T07:09:59Z",
       "kind": "listing",
       "slug": "ratusz-view",
       "rating": 4.88,
-      "reviews": 189,
+      "reviews": 191,
       "source_url": "https://www.airbnb.com/rooms/1396133241621872627"
     },
     {
       "method": "public-page-observation",
-      "observed_at": "2026-12-08T07:08:07Z",
+      "observed_at": "2026-12-10T07:09:59Z",
       "kind": "listing",
       "slug": "koziolki-view",
       "rating": 4.85,
@@ -21,10 +21,10 @@
     },
     {
       "method": "public-page-observation",
-      "observed_at": "2026-12-08T07:08:07Z",
+      "observed_at": "2026-12-10T07:09:59Z",
       "kind": "host",
-      "rating": 4.86,
-      "reviews": 370,
+      "rating": 4.87,
+      "reviews": 372,
       "source_section": "host",
       "source_url": "https://www.airbnb.com/rooms/1396133241621872627",
       "superhost": true
