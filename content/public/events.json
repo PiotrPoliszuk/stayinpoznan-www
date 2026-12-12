@@ -42,7 +42,7 @@
       "url": "https://www.poznan.pl/mim/events/spektakl-nie-boska-komedia-teatr-polski-duza-scena-ul-27-grudnia-8-10-poznan,189069.html",
       "status": "scheduled",
       "source": "Miasto Poznań",
-      "observed_at": "2026-11-21T12:39:46.377310+00:00",
+      "observed_at": "2026-12-12T12:41:28.875705+00:00",
       "revision": 1,
       "fresh": false,
       "slug": "poznan-evt-000003"
@@ -56,7 +56,7 @@
       "url": "https://www.poznan.pl/mim/events/golec-uorkiestra-koncert-koled-i-pastoralek-sala-ziemi-poznan-congres-center-mtp-miedzynarodowe-targi-poznanskie-ul-glogowska-14,186499.html",
       "status": "scheduled",
       "source": "Miasto Poznań",
-      "observed_at": "2026-11-21T12:39:46.377310+00:00",
+      "observed_at": "2026-12-12T12:41:28.875705+00:00",
       "revision": 1,
       "fresh": false,
       "slug": "poznan-evt-000004"
@@ -70,7 +70,7 @@
       "url": "https://www.poznan.pl/mim/events/koncert-wszystkie-drogi-prowadza-do-rzymu-san-remo-na-bis-noworocznie-aula-uam-uniwersytetu-im-adama-mickiewicza-ul-henryka-wien,184750.html",
       "status": "scheduled",
       "source": "Miasto Poznań",
-      "observed_at": "2026-11-21T12:39:46.377310+00:00",
+      "observed_at": "2026-12-12T12:41:28.875705+00:00",
       "revision": 1,
       "fresh": false,
       "slug": "poznan-evt-000005"
@@ -112,7 +112,7 @@
       "url": "https://www.poznan.pl/mim/events/spektakl-baletowy-dziadek-do-orzechow-teatr-wielki-ul-fredry-9-poznan,184656.html",
       "status": "scheduled",
       "source": "Miasto Poznań",
-      "observed_at": "2026-11-21T12:39:46.377310+00:00",
+      "observed_at": "2026-12-12T12:41:28.875705+00:00",
       "revision": 1,
       "fresh": false,
       "slug": "poznan-evt-000008"
@@ -686,7 +686,7 @@
       "url": "https://www.poznan.pl/mim/events/koncert-goniac-kormorany-czyli-wspomnienia-najpiekniejszych-lat-aula-uam-uniwersytetu-im-adama-mickiewicza-ul-henryka-wieniawski,189262.html",
       "status": "scheduled",
       "source": "Miasto Poznań",
-      "observed_at": "2026-11-21T12:39:46.377310+00:00",
+      "observed_at": "2026-12-12T12:41:28.875705+00:00",
       "revision": 1,
       "fresh": false,
       "slug": "poznan-evt-000061"
@@ -998,6 +998,76 @@
       "revision": 1,
       "fresh": false,
       "slug": "poznan-evt-000083"
+    },
+    {
+      "id": "EVT-000084",
+      "title": "Spektakl - I dlatego nie masz męża (Teatr Nowy, Scena Nowa im. Sławy Kwaśniewskiej (wejście od Zaułka K. Feldman), ul. gen. Jana Henryka Dąbrowskiego 5, Poznań)",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "location": "Teatr Nowy, Scena Nowa im. Sławy Kwaśniewskiej (wejście od Zaułka K. Feldman), ul. gen. Jana Henryka Dąbrowskiego 5, Poznań",
+      "url": "https://www.poznan.pl/mim/events/spektakl-i-dlatego-nie-masz-meza-teatr-nowy-scena-nowa-im-slawy-kwasniewskiej-wejscie-od-zaulka-k-feldman-ul-gen-jana-henryka-da,190721.html",
+      "status": "scheduled",
+      "source": "Miasto Poznań",
+      "observed_at": "2026-12-12T12:41:28.875705+00:00",
+      "revision": 1,
+      "fresh": false,
+      "slug": "poznan-evt-000084"
+    },
+    {
+      "id": "EVT-000085",
+      "title": "Koncert - Małe TGD - Prawdziwe Święta (Aula UAM (Uniwersytetu im. Adama Mickiewicza), ul. Henryka Wieniawskiego 1)",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "location": "Aula UAM (Uniwersytetu im. Adama Mickiewicza), ul. Henryka Wieniawskiego 1",
+      "url": "https://www.poznan.pl/mim/events/koncert-male-tgd-prawdziwe-swieta-aula-uam-uniwersytetu-im-adama-mickiewicza-ul-henryka-wieniawskiego-1,190490.html",
+      "status": "scheduled",
+      "source": "Miasto Poznań",
+      "observed_at": "2026-12-12T12:41:28.875705+00:00",
+      "revision": 1,
+      "fresh": false,
+      "slug": "poznan-evt-000085"
+    },
+    {
+      "id": "EVT-000086",
+      "title": "Spektakl - Jednooki król (Teatr Nowy, Scena Nowa im. Sławy Kwaśniewskiej (wejście od Zaułka K. Feldman), ul. gen. Jana Henryka Dąbrowskiego 5, Poznań)",
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-12",
+      "location": "Teatr Nowy, Scena Nowa im. Sławy Kwaśniewskiej (wejście od Zaułka K. Feldman), ul. gen. Jana Henryka Dąbrowskiego 5, Poznań",
+      "url": "https://www.poznan.pl/mim/events/spektakl-jednooki-krol-teatr-nowy-scena-nowa-im-slawy-kwasniewskiej-wejscie-od-zaulka-k-feldman-ul-gen-jana-henryka-dabrowskiego,190705.html",
+      "status": "scheduled",
+      "source": "Miasto Poznań",
+      "observed_at": "2026-12-12T12:41:28.875705+00:00",
+      "revision": 1,
+      "fresh": false,
+      "slug": "poznan-evt-000086"
+    },
+    {
+      "id": "EVT-000087",
+      "title": "Spektakl - Alte Hajm / Stary dom (Teatr Nowy, Scena im. Tadeusza Łomnickiego, ul. gen. Jana Henryka Dąbrowskiego 5, Poznań)",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "location": "Teatr Nowy, Scena im. Tadeusza Łomnickiego, ul. gen. Jana Henryka Dąbrowskiego 5, Poznań",
+      "url": "https://www.poznan.pl/mim/events/spektakl-alte-hajm-stary-dom-teatr-nowy-scena-im-tadeusza-lomnickiego-ul-gen-jana-henryka-dabrowskiego-5-poznan,190707.html",
+      "status": "scheduled",
+      "source": "Miasto Poznań",
+      "observed_at": "2026-12-12T12:41:28.875705+00:00",
+      "revision": 1,
+      "fresh": false,
+      "slug": "poznan-evt-000087"
+    },
+    {
+      "id": "EVT-000088",
+      "title": "Spektakl - 24/7 Nowych Grzechów (Polski Teatr Tańca, ul. S. Taczaka 8, Poznań)",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "location": "Polski Teatr Tańca, ul. S. Taczaka 8, Poznań",
+      "url": "https://www.poznan.pl/mim/events/spektakl-24-7-nowych-grzechow-polski-teatr-tanca-ul-s-taczaka-8-poznan,190739.html",
+      "status": "scheduled",
+      "source": "Miasto Poznań",
+      "observed_at": "2026-12-12T12:41:28.875705+00:00",
+      "revision": 1,
+      "fresh": false,
+      "slug": "poznan-evt-000088"
     }
   ]
 }

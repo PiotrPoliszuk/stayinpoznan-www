@@ -1,7 +1,7 @@
 {
   "schema": "stayinpoznan.publication-status.v1",
-  "checked_at": "2026-12-11T23:47:40.750Z",
-  "workflow_url": "https://github.com/PiotrPoliszuk/stayinpoznan-www/actions/runs/48900706115",
+  "checked_at": "2026-12-12T12:54:33.869Z",
+  "workflow_url": "https://github.com/PiotrPoliszuk/stayinpoznan-www/actions/runs/48976649783",
   "schedule": {
     "cron": "15 4 * * *",
     "timezone": "UTC"
@@ -10,18 +10,18 @@
     {
       "source": "events",
       "state": "read",
-      "checked_at": "2026-12-11T23:47:40.750Z",
-      "last_success_at": "2026-12-11T23:47:40.750Z",
-      "latest_observed_at": "2026-12-11T15:15:40.418Z",
-      "cached_records": 71,
+      "checked_at": "2026-12-12T12:54:33.869Z",
+      "last_success_at": "2026-12-12T12:54:33.869Z",
+      "latest_observed_at": "2026-12-12T12:41:28.875Z",
+      "cached_records": 76,
       "acquisition": "repository-snapshot",
-      "snapshot_at": "2026-12-11T23:47:02Z"
+      "snapshot_at": "2026-12-12T12:54:07Z"
     },
     {
       "source": "ratings",
       "state": "read",
-      "checked_at": "2026-12-11T23:47:40.750Z",
-      "last_success_at": "2026-12-11T23:47:40.750Z",
+      "checked_at": "2026-12-12T12:54:33.869Z",
+      "last_success_at": "2026-12-12T12:54:33.869Z",
       "latest_observed_at": "2026-12-10T07:09:59.000Z",
       "cached_records": 3,
       "acquisition": "repository-rating-observation"
@@ -29,7 +29,7 @@
     {
       "source": "reviews",
       "state": "not-configured",
-      "checked_at": "2026-12-11T23:47:40.750Z",
+      "checked_at": "2026-12-12T12:54:33.869Z",
       "last_success_at": null,
       "latest_observed_at": null,
       "cached_records": 0
@@ -37,6 +37,6 @@
   ],
   "website_settings": {
     "state": "read",
-    "snapshot_at": "2026-12-11T23:47:02Z"
+    "snapshot_at": "2026-12-12T12:54:07Z"
   }
 }
