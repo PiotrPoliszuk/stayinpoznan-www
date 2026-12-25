@@ -322,3 +322,4 @@ export const faq = [
   ["Czy to dobry nocleg na Pyrkon lub wydarzenia MTP?", "Tak, jeśli cenisz pobyt na Starym Mieście i dojazd tramwajem do MTP. W czasie największych wydarzeń warto rezerwować z dużym wyprzedzeniem."],
   ["Czy można przyjechać ze zwierzęciem?", "Zasady dotyczące zwierząt mogą różnić się między ofertami. Sprawdź aktualne udogodnienia i regulamin na stronie rezerwacji przed potwierdzeniem pobytu."],
 ];
+// PZN AppFactory daily test 20261226 (never merged)
