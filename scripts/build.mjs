@@ -312,10 +312,25 @@ function eventsHubPage() {
   return layout({ title, description, path, body, pageClass: "events-page", schema: [breadcrumbSchema([{ name: "Strona główna", path: "/" }, { name: "Wydarzenia", path }])] });
 }
 
+// Repeated performances can share a name and venue. Keep existing URLs and
+// unique titles stable, even when two performances fall on the same day.
+const eventName = event => event.rawName || event.name;
+const eventNameCounts = new Map();
+const performanceCounts = new Map();
+const performanceKey = event => JSON.stringify([eventName(event), event.startDate]);
+for (const event of events) {
+  const name = eventName(event);
+  const key = performanceKey(event);
+  eventNameCounts.set(name, (eventNameCounts.get(name) || 0) + 1);
+  performanceCounts.set(key, (performanceCounts.get(key) || 0) + 1);
+}
+
 function eventPage(event) {
   const path = `/wydarzenia/${event.slug}/`;
   const rawName = event.rawName || event.name;
-  const title = `Nocleg na ${rawName} Poznań | Apartament Stary Rynek`;
+  const date = eventNameCounts.get(rawName) > 1 ? ` · ${event.startDate}` : "";
+  const edition = performanceCounts.get(performanceKey(event)) > 1 ? ` · ${event.slug.replace(/^poznan-evt-/, "EVT-")}` : "";
+  const title = `Nocleg na ${rawName}${date}${edition} Poznań | Apartament Stary Rynek`;
   const description = `Nocleg na ${rawName} (${event.dateLabel}) w Poznaniu. Prywatny apartament przy Starym Rynku, praktyczny dojazd, klimatyzacja i Wi-Fi.`;
   const eventFaq = [
     [`Kiedy odbywa się ${rawName}?`, `${rawName} zaplanowano na ${event.dateLabel}. Przed wyjazdem potwierdź datę i godziny na oficjalnej stronie organizatora.`],
